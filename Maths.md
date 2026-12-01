@@ -4,6 +4,8 @@
 
 # DIBEOS
 
+[The Guide of Integration I Wish I Had DIBEOS](https://www.youtube.com/watch?v=JzZ8vCP-N4g)   
+
 [The Explanation of Integrals I Wish I Had DIBEOS](https://www.youtube.com/watch?v=idh_u7jasPw)
 
 ---
