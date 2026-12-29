@@ -1356,3 +1356,4 @@ where $\varepsilon_{ijk}$ is the completely antisymmetric symbol taking values $
 * **Tensor Nature:** Because the cross product depends on the orientation of the coordinate system (the handedness of the frame), it actually yields an **axial vector** (or pseudovector) rather than a true polar vector. Under a parity inversion (spatial reflection), an axial vector retains its sign, which is reflected mathematically by how pseudotensors transform under coordinate transformations.
 
 ---
+
