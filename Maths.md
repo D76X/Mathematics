@@ -26,6 +26,8 @@
 
 [https://www.youtube.com/@AbideByReason](https://www.youtube.com/@AbideByReason) 
 
+[Why is the Earth 4.5 × 10⁹ years old? Abide By Reason](https://www.youtube.com/watch?v=YqpDDhUoEgc&t=926s)  
+
 [How Absolute Zero Was Discovered Abide By Reason](https://www.youtube.com/watch?v=Cy0lixk3aVw)    
 
 [Lagrangian vs Hamiltonian Mechanics  Abide By Reason](https://www.youtube.com/watch?v=tpp1Ahmij_Q)   
